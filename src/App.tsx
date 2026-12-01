@@ -2,6 +2,17 @@ import { demos, type Demo } from "./demos";
 import { ThemeToggle } from "./ThemeToggle";
 
 const STANDARD_URL = "https://github.com/optivem/demo#the-demo-app-standard";
+const BOOKING_URL = "https://calendly.com/valentinajemuovic/process-automation";
+
+function DemoGrid({ items }: { items: Demo[] }) {
+  return (
+    <ul className="m-0 grid list-none grid-cols-[repeat(auto-fit,minmax(16rem,1fr))] gap-4 p-0">
+      {items.map((demo) => (
+        <DemoCard key={demo.name} demo={demo} />
+      ))}
+    </ul>
+  );
+}
 
 function DemoCard({ demo }: { demo: Demo }) {
   return (
@@ -16,6 +27,11 @@ function DemoCard({ demo }: { demo: Demo }) {
         <a className="inline-flex min-h-11 items-center font-semibold" href={demo.repo}>
           Source
         </a>
+        {demo.guide && (
+          <a className="inline-flex min-h-11 items-center font-semibold" href={demo.guide}>
+            Guided tour
+          </a>
+        )}
       </div>
     </li>
   );
@@ -32,13 +48,28 @@ export function App() {
         Small, phone-first web apps, one per line of work. All data, companies and people are invented. In every demo
         the AI suggests, shows its reason and confidence, and a person decides.
       </p>
-      <ul className="m-0 grid list-none grid-cols-[repeat(auto-fit,minmax(16rem,1fr))] gap-4 p-0">
-        {demos.map((demo) => (
-          <DemoCard key={demo.name} demo={demo} />
-        ))}
-      </ul>
+      <DemoGrid items={demos.filter((demo) => demo.section === "ai")} />
+      <h2 className="mt-12 mb-2 text-xl font-bold">How we build it</h2>
+      <p className="m-0 mb-6 max-w-2xl text-(--t-muted)">
+        One system built three times, kept in step by the same specs, acceptance tests and release pipeline.
+      </p>
+      <DemoGrid items={demos.filter((demo) => demo.section === "engineering")} />
+      <section className="mt-12 max-w-2xl rounded-[10px] border border-(--t-border) bg-(--t-surface) p-5">
+        <h2 className="m-0 mb-2 text-xl font-bold">About me</h2>
+        <p className="m-0 mb-3 text-(--t-muted)">
+          I'm Valentina Jemuović. I automate business processes with AI: first I watch how the work is actually done,
+          then I simplify it, and only then do I automate what's worth automating. In my systems the AI suggests and a
+          person decides, and the results are checked with automated tests.
+        </p>
+        <p className="m-0 mb-4 text-(--t-muted)">
+          I've worked in business process automation for 10+ years, as an analyst, project manager and developer.
+        </p>
+        <a className="inline-flex min-h-11 items-center font-semibold" href={BOOKING_URL}>
+          Book a 30-minute call about process automation
+        </a>
+      </section>
       <footer className="mt-10 text-sm text-(--t-muted)">
-        Every demo follows the <a href={STANDARD_URL}>demo-app standard</a>.
+        Every AI demo follows the <a href={STANDARD_URL}>demo-app standard</a>.
       </footer>
     </main>
   );

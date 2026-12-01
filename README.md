@@ -11,6 +11,12 @@ This repo holds the hub site (a small Vite + React app) and **the demo-app stand
 | Finance: bookkeeping, tax, month-end close and controlling for finance teams | [finance.optivem.com](https://finance.optivem.com) | [optivem/finance](https://github.com/optivem/finance) | English, German, French, Serbian (Cyrillic) | partly: 2 gaps (checked 2026-12-01), see [issues](https://github.com/optivem/finance/issues?q=label%3Astandard) |
 | Electro: field reports, hours and billing, measurements and worker papers for an electrical contractor | [electro.optivem.com](https://electro.optivem.com) | [optivem/electro](https://github.com/optivem/electro) | Serbian (Cyrillic), German | partly: 1 gap (checked 2026-12-01), see [issues](https://github.com/optivem/electro/issues?q=label%3Astandard) |
 
+## How we build it
+
+| Demo | Live | Repo | Languages | Meets the standard |
+|------|------|------|-----------|--------------------|
+| Shop: a small online shop built in Java, .NET and TypeScript, as a monolith and as frontend + backend, with acceptance tests and a CI/CD pipeline to production ([guided tour](https://github.com/optivem/shop/blob/main/docs/tour.md)) | [shop.optivem.com](https://shop.optivem.com) | [optivem/shop](https://github.com/optivem/shop) | English, Serbian (Cyrillic), German, French | not in scope: a multi-language reference system on Google Cloud Run, not a phone-first Vite app |
+
 ## The demo-app standard
 
 Every demo app in the `optivem` org meets all of these. Where a demo deviates, its README says so and why.
@@ -57,7 +63,7 @@ Every demo app in the `optivem` org meets all of these. Where a demo deviates, i
 2. Copy the structure from an existing demo (`src/registry/`, `src/module-template/`, `src/mocks/`, `src/lib/`, `scripts/check-i18n.mjs`, `tests/smoke/`, `.github/workflows/ci.yml`, `CLAUDE.md`), then give it its own look in `src/styles/theme.css`.
 3. Tick every box above, or note the deviation and why in the demo's README.
 4. Deploy it on Cloudflare Pages: see [Cloudflare Pages setup](#cloudflare-pages-setup), with the demo-app settings.
-5. Add the demo to the table above and to `src/demos.ts` (the hub shows one card per entry).
+5. Add the demo to the table above and to `src/demos.ts` with `section: "ai"` (the hub shows one card per entry).
 
 ## The hub site
 
