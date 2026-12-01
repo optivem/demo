@@ -17,7 +17,7 @@ export const demos: Demo[] = [
   {
     name: "Finance",
     summary: "Bookkeeping, tax, month-end close, review and controlling for finance teams, in one workspace.",
-    languages: ["English", "Serbian (Cyrillic)"],
+    languages: ["English", "German", "French", "Serbian (Cyrillic)"],
     url: "https://finance.optivem.com",
     repo: "https://github.com/optivem/finance",
     screenshot: "/screens/finance.jpg",
