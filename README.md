@@ -20,6 +20,7 @@ Every demo app in the `optivem` org meets all of these. Where a demo deviates, i
 - [ ] Vite + React 19 + TypeScript + React Router 7, function components and hooks.
 - [ ] Tailwind 4, Radix UI, shadcn-style `src/components/ui/` (`class-variance-authority`, `clsx`, `tailwind-merge`, `components.json`).
 - [ ] `--t-*` theme tokens in `src/styles/theme.css`, light and dark. Each demo has its own look.
+- [ ] Light theme by default, whatever the OS setting: business and finance software is light by convention (dense tables read best as dark text on a light surface, and the screen matches the printed document). Dark is opt-in through a toggle in the top bar, remembered in localStorage and applied before first paint, so there is no flash.
 - [ ] i18next with JSON locales.
 
 ### Structure

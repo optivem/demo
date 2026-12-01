@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 :root {
+  color-scheme: light;
   --t-bg: #f4f6f9;
   --t-surface: #ffffff;
   --t-border: #e2e7ee;
@@ -10,16 +11,15 @@
   --t-link-hover: #072a52;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --t-bg: #0b1626;
-    --t-surface: #12233a;
-    --t-border: #25395a;
-    --t-ink: #e6edf6;
-    --t-muted: #9fb0c5;
-    --t-link: #8bb9f5;
-    --t-link-hover: #b5d3fa;
-  }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --t-bg: #0b1626;
+  --t-surface: #12233a;
+  --t-border: #25395a;
+  --t-ink: #e6edf6;
+  --t-muted: #9fb0c5;
+  --t-link: #8bb9f5;
+  --t-link-hover: #b5d3fa;
 }
 
 body {

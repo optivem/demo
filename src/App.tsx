@@ -1,4 +1,5 @@
 import { demos, type Demo } from "./demos";
+import { ThemeToggle } from "./ThemeToggle";
 
 const STANDARD_URL = "https://github.com/optivem/demo#the-demo-app-standard";
 
@@ -23,7 +24,10 @@ function DemoCard({ demo }: { demo: Demo }) {
 export function App() {
   return (
     <main className="mx-auto max-w-4xl px-4 pt-8 pb-12">
-      <h1 className="m-0 mb-2 text-[1.75rem] font-bold">Optivem demos</h1>
+      <div className="mb-2 flex items-start justify-between gap-4">
+        <h1 className="m-0 text-[1.75rem] font-bold">Optivem demos</h1>
+        <ThemeToggle />
+      </div>
       <p className="m-0 mb-8 max-w-2xl text-(--t-muted)">
         Small, phone-first web apps, one per line of work. All data, companies and people are invented. In every demo
         the AI suggests, shows its reason and confidence, and a person decides.
