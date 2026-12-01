@@ -6,7 +6,7 @@ const BOOKING_URL = "https://calendly.com/valentinajemuovic/process-automation";
 
 function DemoGrid({ items }: { items: Demo[] }) {
   return (
-    <ul className="m-0 grid list-none grid-cols-[repeat(auto-fit,minmax(16rem,1fr))] gap-4 p-0">
+    <ul className="m-0 grid list-none grid-cols-[repeat(auto-fill,minmax(min(20rem,100%),1fr))] gap-4 p-0">
       {items.map((demo) => (
         <DemoCard key={demo.name} demo={demo} />
       ))}
@@ -14,9 +14,28 @@ function DemoGrid({ items }: { items: Demo[] }) {
   );
 }
 
+function Laptop({ demo }: { demo: Demo }) {
+  return (
+    <a href={demo.url} className="mb-2 block" aria-label={`Open the ${demo.name} demo`}>
+      <div className="rounded-t-[10px] border-[6px] border-b-[10px] border-[#1f2937] bg-[#1f2937]">
+        <img
+          src={demo.screenshot}
+          alt={`${demo.name} demo on a desktop screen`}
+          width={1280}
+          height={800}
+          loading="lazy"
+          className="block aspect-[16/10] w-full rounded-[3px] object-cover object-top"
+        />
+      </div>
+      <div className="mx-[-6%] h-2.5 rounded-b-[8px] bg-[#9ca3af]" />
+    </a>
+  );
+}
+
 function DemoCard({ demo }: { demo: Demo }) {
   return (
     <li className="flex flex-col gap-2 rounded-[10px] border border-(--t-border) bg-(--t-surface) p-5">
+      <Laptop demo={demo} />
       <h2 className="m-0 text-xl font-semibold">{demo.name}</h2>
       <p className="m-0 flex-1 text-(--t-muted)">{demo.summary}</p>
       <span className="text-sm">{demo.languages.join(" · ")}</span>

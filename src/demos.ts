@@ -6,6 +6,8 @@ export type Demo = {
   repo: string;
   /** "ai": an AI business-process demo under the demo-app standard. "engineering": how the work is built and shipped. */
   section: "ai" | "engineering";
+  /** Desktop screenshot (1280x800) in public/screens/, shown in a laptop frame on the card. */
+  screenshot: string;
   /** Optional walkthrough of the repo, for reviewers. */
   guide?: string;
 };
@@ -18,6 +20,7 @@ export const demos: Demo[] = [
     languages: ["English", "Serbian (Cyrillic)"],
     url: "https://finance.optivem.com",
     repo: "https://github.com/optivem/finance",
+    screenshot: "/screens/finance.jpg",
     section: "ai",
   },
   {
@@ -27,6 +30,7 @@ export const demos: Demo[] = [
     languages: ["Serbian (Cyrillic)", "German"],
     url: "https://electro.optivem.com",
     repo: "https://github.com/optivem/electro",
+    screenshot: "/screens/electro.jpg",
     section: "ai",
   },
   {
@@ -36,6 +40,7 @@ export const demos: Demo[] = [
     languages: ["English", "Serbian (Cyrillic)", "German", "French"],
     url: "https://shop.optivem.com",
     repo: "https://github.com/optivem/shop",
+    screenshot: "/screens/shop.jpg",
     section: "engineering",
     guide: "https://github.com/optivem/shop/blob/main/docs/tour.md",
   },
