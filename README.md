@@ -8,8 +8,8 @@ This repo holds the hub site (`index.html`) and **the demo-app standard**: the c
 
 | Demo | Live | Repo | Languages | Meets the standard |
 |------|------|------|-----------|--------------------|
-| Finance: bookkeeping, tax, month-end close and controlling for finance teams | [finance.optivem.com](https://finance.optivem.com) | [optivem/finance](https://github.com/optivem/finance) | English, Serbian (Cyrillic) | not checked yet |
-| Electro: field reports, hours and billing, measurements and worker papers for an electrical contractor | [electro.optivem.com](https://electro.optivem.com) | [optivem/electro](https://github.com/optivem/electro) | Serbian (Cyrillic), German | not checked yet |
+| Finance: bookkeeping, tax, month-end close and controlling for finance teams | [finance.optivem.com](https://finance.optivem.com) | [optivem/finance](https://github.com/optivem/finance) | English, Serbian (Cyrillic) | partly: 2 gaps (checked 2026-12-01), see [issues](https://github.com/optivem/finance/issues?q=label%3Astandard) |
+| Electro: field reports, hours and billing, measurements and worker papers for an electrical contractor | [electro.optivem.com](https://electro.optivem.com) | [optivem/electro](https://github.com/optivem/electro) | Serbian (Cyrillic), German | partly: 1 gap (checked 2026-12-01), see [issues](https://github.com/optivem/electro/issues?q=label%3Astandard) |
 
 ## The demo-app standard
 
