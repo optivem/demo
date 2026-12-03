@@ -1,5 +1,7 @@
 # Optivem demos
 
+[![CI](https://github.com/optivem/demo/actions/workflows/ci.yml/badge.svg)](https://github.com/optivem/demo/actions/workflows/ci.yml)
+
 Demo web apps by Optivem, all at **https://demo.optivem.com**. Each demo is a small, phone-first app for one line of work, with invented data. AI suggests, a person decides.
 
 This repo holds the hub site (a small Vite + React app) and **the demo-app standard**: the checklist every demo repo meets.
