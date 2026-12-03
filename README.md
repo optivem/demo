@@ -1,6 +1,6 @@
 # Optivem demos
 
-[![CI](https://github.com/optivem/demo/actions/workflows/ci.yml/badge.svg)](https://github.com/optivem/demo/actions/workflows/ci.yml)
+[![pipeline](https://github.com/optivem/demo/actions/workflows/pipeline.yml/badge.svg)](https://github.com/optivem/demo/actions/workflows/pipeline.yml)
 
 Demo web apps by Optivem, all at **https://demo.optivem.com**. Each demo is a small, phone-first app for one line of work, with invented data. AI suggests, a person decides.
 
@@ -62,7 +62,7 @@ Every demo app in the `optivem` org meets all of these. Where a demo deviates, i
 ## Starting a new demo
 
 1. Create the repo: `gh repo create optivem/<name> --public`.
-2. Copy the structure from an existing demo (`src/registry/`, `src/module-template/`, `src/mocks/`, `src/lib/`, `scripts/check-i18n.mjs`, `tests/smoke/`, `.github/workflows/ci.yml`, `CLAUDE.md`), then give it its own look in `src/styles/theme.css`.
+2. Copy the structure from an existing demo (`src/registry/`, `src/module-template/`, `src/mocks/`, `src/lib/`, `scripts/check-i18n.mjs`, `tests/smoke/`, `.github/workflows/pipeline.yml`, `CLAUDE.md`), then give it its own look in `src/styles/theme.css`.
 3. Tick every box above, or note the deviation and why in the demo's README.
 4. Deploy it on Cloudflare Pages: see [Cloudflare Pages setup](#cloudflare-pages-setup), with the demo-app settings.
 5. Add the demo to the table above and to `src/demos.ts` with `section: "ai"` (the hub shows one card per entry), and save a 1280×800 light-theme screenshot of it as `public/screens/<name>.jpg`.
